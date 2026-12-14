@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sanika  
 
-🎓 **Computer Engineering Graduate** | 📊 **Data & Business Analyst** | 🤖 **AI/ML Enthusiast**  
+🎓 **Computer Engineering Graduate** | **CFA LEVEL 1 passed** | 📊 **Data & Business Analyst** | 🤖 **AI/ML Enthusiast**  
 
 ---
 
@@ -14,6 +14,13 @@ My work lies at the intersection of **data analytics, business intelligence, and
 
 ## 🧠 Skills & Tools  
 
+**Finance** 
+- Financial Statement Analysis
+- Modern Portfolio Theory
+- Risk Metrics (VaR, Sharpe Ratio, Beta)
+- Fixed Income & Derivatives Fundamentals
+- Market Research
+  
 **Programming**
 - Java, Python, Javascript
   
@@ -35,7 +42,8 @@ My work lies at the intersection of **data analytics, business intelligence, and
 - Git & GitHub, Jupyter Notebook, VS Code  
 
 ## 🌱 Currently Exploring  
-- Advanced **Machine Learning & Financial Analytics**  
+- **Quantitative Analysis** 
+- **Machine Learning & Financial Analytics**  
 - **AI-driven FinTech** applications  
 - **Data storytelling** and visualization best practices  
 
